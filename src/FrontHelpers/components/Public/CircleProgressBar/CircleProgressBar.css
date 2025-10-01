@@ -1,0 +1,8 @@
+.circleProgress {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.textProgressBar {
+  /* fill: white !important; */
+  /* font-size: 10px; */
+}

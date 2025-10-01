@@ -1,0 +1,1 @@
+export const GET_SALON_CUSTOMER = 'GET_SALON_CUSTOMER'

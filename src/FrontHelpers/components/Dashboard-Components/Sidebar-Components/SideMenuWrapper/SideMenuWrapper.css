@@ -1,0 +1,21 @@
+li:hover .svgColor path {
+    stroke: #fff;
+}
+
+.itemMenu {
+    color: #fff;
+    background-color: #b1c9e9;
+}
+.itemMenu .svgColor path {
+    stroke: #fff;
+}
+
+.hoverAll:hover p {
+    color: #fff;
+}
+.hoverAll:hover .svgColor path {
+    stroke: #004096;
+}
+
+
+  

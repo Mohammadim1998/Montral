@@ -1,0 +1,7 @@
+.activeMoreBtn {
+  background-color: #4a5365;
+  border-radius: 100px;
+}
+.activeMoreBtn svg path {
+  stroke: #fff;
+}

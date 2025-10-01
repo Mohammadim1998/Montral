@@ -1,0 +1,14 @@
+.mapboxgl-control-container {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+.mapboxgl-ctrl-attrib-inner {
+    display: none;
+}
+
+main.BusinessInfoLocationWrapper select {
+    /* color: black; */
+    font-size: 13px;
+}

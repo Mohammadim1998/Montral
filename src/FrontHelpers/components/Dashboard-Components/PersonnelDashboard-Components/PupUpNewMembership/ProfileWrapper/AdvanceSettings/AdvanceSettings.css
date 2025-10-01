@@ -1,0 +1,9 @@
+input[type="radio"]:checked + label > span , .selectedDay {
+    background:url("../../../../../../images/dashboardImages/checked.svg") 100%;
+    border: none;
+}
+input:checked + label > .card {
+    background: #004096;
+    color: white;
+    border: none;
+}

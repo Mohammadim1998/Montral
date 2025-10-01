@@ -1,0 +1,21 @@
+{/* <li className="hover:text-[#6446ce]">
+                            <Link href="/blog">{lng('navBlog')}</Link>
+                        </li>
+                        <li className="hover:text-[#6446ce]">
+                            <Link href="/support">{lng('navSupport')}</Link>
+                        </li>
+                        <li className="hover:text-[#6446ce]">
+                            <Link href="/aboutUs">{lng('navAboutUs')}</Link>
+                        </li>
+                        <li className="hover:text-[#6446ce]">
+                            <Link href="/business-register">
+                                {lng('navBusinessRegister')}
+                            </Link>
+                        </li> */}
+                    {/* <Link
+                        href="/login"
+                        className="flex justify-between items-center gap-2 md:gap-1"
+                    >
+                        <span>{lng('login')}</span>
+                        <img src="/icon/LoginWhite.svg" className="w-6 h-6" />
+                    </Link> */}

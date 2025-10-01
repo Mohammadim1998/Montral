@@ -1,0 +1,40 @@
+.swiper-button-next-ourSuggest,
+.swiper-button-prev-ourSuggest,
+.swiper-button-next-latest,
+.swiper-button-prev-latest {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #ffffff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #E8E8E8;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.swiper-button-next-ourSuggest::after,
+.swiper-button-prev-ourSuggest::after,
+.swiper-button-next-latest::after,
+.swiper-button-prev-latest::after {
+    font-size: 20px;
+}
+
+.swiper-button-next-ourSuggest:active,
+.swiper-button-prev-ourSuggest:active,
+.swiper-button-next-latest:active,
+.swiper-button-prev-latest:active {
+    background-color: #e0e0e0;
+}
+
+.swiper-button-next-ourSuggest,.swiper-button-next-latest {
+    right: -20px;
+}
+
+.swiper-button-prev-ourSuggest,.swiper-button-prev-latest {
+    left: -20px;
+}

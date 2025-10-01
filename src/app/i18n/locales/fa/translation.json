@@ -1,0 +1,8 @@
+{
+  "hi": "سلام",
+  "getNewOtpCode": "لطفا یک کد جدید بگیرید",
+  "wrongOTPCode": "کد وارد شده اشتباه است",
+  "PhoneNumberRequired": "شماره تماس الزامی است",
+  "phoneNumberExistinDB": "این شماره تماس قبلا ثبت شده است",
+  "onSendingReq": "در حال ارسال درخواست به سرور"
+}

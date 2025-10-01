@@ -1,0 +1,11 @@
+.container {
+    box-shadow: 5px 5px 10px 0px #a6abbd;
+    box-shadow: -5px -5px 10px 0px #fafbff;
+    border: 1px solid #ffffff66;
+    background: #ebecf0;
+    /* background: linear-gradient(
+        135.37deg,
+        rgba(0, 0, 0, 0.4) 4.29%,
+        rgba(255, 255, 255, 0.4) 95.6%
+    ); */
+}

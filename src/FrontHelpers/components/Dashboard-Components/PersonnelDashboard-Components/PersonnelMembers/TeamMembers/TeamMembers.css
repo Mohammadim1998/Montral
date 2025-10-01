@@ -1,0 +1,4 @@
+input[type="checkbox"]:checked + label {
+    background:url("../../../../../images//dashboardImages/checked.svg") 100%;
+    border: none;
+}

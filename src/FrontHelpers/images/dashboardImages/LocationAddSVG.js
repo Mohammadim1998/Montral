@@ -1,0 +1,34 @@
+import * as React from 'react'
+
+const LocationAddSVG = (props, width, height, stroke) => (
+    <svg
+        width={width}
+        height={height}
+        viewBox="0 0 24 24"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        {...props}
+    >
+        <g opacity="0.4">
+            <path
+                d="M9.25 11H14.75"
+                stroke={stroke}
+                strokeWidth="1.5"
+                strokeLinecap="round"
+            />
+            <path
+                d="M12 13.75V8.25"
+                stroke={stroke}
+                strokeWidth="1.5"
+                strokeLinecap="round"
+            />
+        </g>
+        <path
+            d="M3.6202 8.49C5.5902 -0.169998 18.4202 -0.159997 20.3802 8.5C21.5302 13.58 18.3702 17.88 15.6002 20.54C13.5902 22.48 10.4102 22.48 8.3902 20.54C5.6302 17.88 2.4702 13.57 3.6202 8.49Z"
+            stroke={stroke}
+            strokeWidth="1.5"
+        />
+    </svg>
+)
+
+export default LocationAddSVG

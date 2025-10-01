@@ -1,0 +1,12 @@
+.svgColorMenu svg path {
+    stroke: #e7effa;
+    /* stroke: red; */
+}
+/* .hoverStyle:hover svg path {
+    stroke: #e7effa;
+} */
+.hoverStyle:hover {
+    /* stroke: #e7effa; */
+    /* stroke: #1b8966; */
+    /* background-color: #004096; */
+}

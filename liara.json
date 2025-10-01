@@ -1,0 +1,13 @@
+{
+    "platform": "next",
+    "app": "biitifo",
+    "disks": [
+        {
+            "name": "public",
+            "mountTo": "public/uploads"
+        }
+    ],
+    "next": {
+        "mirror": false
+    }
+}

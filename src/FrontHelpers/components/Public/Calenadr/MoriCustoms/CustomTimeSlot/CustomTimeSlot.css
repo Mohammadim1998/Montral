@@ -1,0 +1,64 @@
+.CustomTimeSlot {
+    z-index: 1;
+    background-color: #fff !important;
+    height: 18px;
+    border-top: 0.5px solid #dcd9e9;
+}
+
+.CustomTimeSlot:hover {
+    background-color: #d0e0f5 !important;
+    color: #00347a;
+}
+
+.rbc-day-slot.rbc-time-column {
+    background-color: #fff !important;
+}
+
+.CustomTimeSlot.clicked {
+    background-color: #d0e0f5 !important;
+    color: #00347a;
+}
+
+.rbc-slot-selecting .CustomTimeSlot {
+    display: none;
+}
+
+.CustomTimeSlotTooltip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border-radius: 2px;
+    border-top-left-radius: 20px;
+    min-width: 180px;
+    z-index: 1;
+    max-width: 250px;
+    position: absolute;
+    right: 50%;
+    margin-top: 18px;
+}
+
+.CustomTimeSlotTooltip > .Time {
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    background-color: #004096;
+    color: white;
+    padding: 6px;
+    margin-bottom: 15px;
+    border-top-left-radius: 15px;
+    direction: ltr;
+}
+
+.CustomTimeSlot {
+    font-size: 13px;
+    text-align: center;
+}
+.reserved-slot {
+    z-index: 1 !important;
+  /* background-color: #832020 !important;  */
+  cursor: not-allowed;
+  opacity: 0.6;
+  pointer-events: none; 
+ 
+}

@@ -1,0 +1,40 @@
+.MoriDatePickerMulti {
+    align-items: stretch;
+    cursor: pointer;
+    text-align: center;
+}
+
+.MoriDatePickerMulti .rmdp-container {
+    height: 100% !important;
+    display: flex !important;
+}
+
+.MoriDatePickerMulti .rmdp-container input.rmdp-input {
+    height: 48px;
+    width: 150px;
+    border: none;
+    border-radius: 0;
+    text-align: center;
+    direction: ltr;
+}
+
+.inputBgTransparent .rmdp-container input.rmdp-input {
+    background-color: transparent;
+    height: auto;
+}
+
+.rmdp-day span {
+    border-radius: 8px !important;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.rmdp-day,
+.rmdp-week-day {
+    margin: 0px;
+    width: 40px !important;
+    height: 46px !important;
+}
+/* .rmdp-day.rmdp-today > span {
+  background-color: purple !important;
+} */

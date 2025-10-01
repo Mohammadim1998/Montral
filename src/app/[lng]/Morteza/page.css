@@ -1,0 +1,10 @@
+.MainWrapperMori {
+  display: flex;
+}
+
+.MainWrapperMori .SideBar {
+  width: 25%;
+}
+.MainWrapperMori .Content {
+  width: 75%;
+}

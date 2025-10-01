@@ -1,0 +1,76 @@
+.inputOtpStyle > div {
+    direction: ltr;
+    /* gap: 3px; */
+}
+.inputOtpStyle > div > input {
+    background: transparent;
+    /* border: 1px solid #cbcbcb; */
+    /* border-radius: 4px; */
+}
+ .inputOtpStyle > div > input {
+        width: 45px !important;
+        height: 45px;
+        margin: 0 6px;
+        /* gap: 4px; */
+        /* border-radius: 3px; */
+    }
+
+/* @media only screen and (min-width: 400px) {
+    .inputOtpStyle > div > input {
+        width: 45px !important;
+        height: 45px;
+        margin: 0 4px;
+        gap: 10px;
+        border-radius: 3px;
+    }
+}
+@media only screen and (min-width: 639px) {
+    .inputOtpStyle > div > input {
+        width: 45px !important;
+        height: 45px;
+        margin: 0 8px;
+        border-radius: 3px;
+    }
+}
+
+@media only screen and (min-width: 767px) {
+    .inputOtpStyle > div > input {
+        width: 45px !important;
+        height: 45px;
+        margin: 0 8px;
+        border-radius: 3px;
+    }
+} */
+
+/* @media only screen and (min-width: 1023px) {
+    .inputOtpStyle > div > input {
+        width: 77px !important;
+        height: 40px;
+        margin: 0 10px;
+        border-radius: 4px;
+    }
+}
+
+@media only screen and (min-width: 1279px) {
+    .inputOtpStyle > div > input {
+        width: 88px !important;
+        height: 44px;
+        margin: 0 15px;
+        border-radius: 4px;
+    }
+}
+
+@media only screen and (min-width: 1535px) {
+    .inputOtpStyle > div > input {
+        width: 88px !important;
+        height: 44px;
+        margin: 0 15px;
+        border-radius: 4px;
+    }
+} */
+/* width: "88px",
+              height: "48px",
+              backgroundColor: "transparent",
+              border: "1px solid #CBCBCB",
+              borderRadius: "4px",
+              margin: "0 10px", */

@@ -1,0 +1,25 @@
+/* .calendar {
+  width: calc(100% - 234px);
+  max-height: calc(100% - 140px);
+  right: 234px;
+} */
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #fafafa;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+/* Handle on hover */
+/* ::-webkit-scrollbar-thumb:hover {
+  background: #ca8e8e;
+} */

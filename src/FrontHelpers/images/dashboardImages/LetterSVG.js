@@ -1,0 +1,48 @@
+import * as React from 'react'
+const LetterSVG = (props) => (
+    <svg
+        width="32"
+        height="32"
+        viewBox="0 0 32 32"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        {...props}
+    >
+        <path
+            d="M6 12.5C6 9 8 7.5 11 7.5H21C24 7.5 26 9 26 12.5V19.5C26 23 24 24.5 21 24.5H11"
+            stroke="#001BC2"
+            strokeWidth="1.5"
+            strokeMiterlimit="10"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+        />
+        <path
+            opacity="0.4"
+            d="M21 13L17.87 15.5C16.84 16.32 15.15 16.32 14.12 15.5L11 13"
+            stroke="#001BC2"
+            strokeWidth="1.5"
+            strokeMiterlimit="10"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+        />
+        <path
+            opacity="0.4"
+            d="M6 20.5H12"
+            stroke="#001BC2"
+            strokeWidth="1.5"
+            strokeMiterlimit="10"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+        />
+        <path
+            opacity="0.4"
+            d="M6 16.5H9"
+            stroke="#001BC2"
+            strokeWidth="1.5"
+            strokeMiterlimit="10"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+        />
+    </svg>
+)
+export default LetterSVG

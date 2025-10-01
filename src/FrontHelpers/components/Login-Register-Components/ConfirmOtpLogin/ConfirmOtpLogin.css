@@ -1,0 +1,16 @@
+.inputOtpStyle > div {
+    direction: ltr;
+    /* gap: 3px; */
+}
+.inputOtpStyle > div > input {
+    background: transparent;
+    /* border: 1px solid #cbcbcb; */
+    /* border-radius: 4px; */
+}
+ .inputOtpStyle > div > input {
+        width: 45px !important;
+        height: 45px;
+        margin: 0 6px;
+        /* gap: 4px; */
+        /* border-radius: 3px; */
+    }

@@ -1,0 +1,11 @@
+.SalonImgWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.SalonImgWrapper p.lableUpload {
+    font-size: 13px;
+    margin-top: 16px;
+    cursor: pointer;
+}
